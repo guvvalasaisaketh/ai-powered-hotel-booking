@@ -8,7 +8,7 @@ This project uses machine learning to predict hotel booking cancellations, estim
 
 The hotel_bookings.csv dataset contains historical hotel booking information, including customer details, booking behaviour, cancellation status, room types and average daily rates (ADR).
 
-## Jupyter Notebook (Saketh_group.ipynb)
+## Jupyter Notebook (Hotel_booking.ipynb)
 
 The Jupyter Notebook contains the complete machine learning workflow, including data inspection, data cleaning, exploratory data analysis, feature engineering, feature selection, preprocessing, model training, hyperparameter tuning and performance evaluation.
 
@@ -40,7 +40,7 @@ pip install streamlit pandas numpy scikit-learn==1.6.1 xgboost joblib matplotlib
 
 ## How to Run the Jupyter Notebook
 
-Open Saketh_group.ipynb in Jupyter Notebook and ensure that hotel_bookings.csv is available in the working directory. Run all cells sequentially to perform the analysis, train and evaluate the models, generate SHAP plots and export the trained model.
+Open Hotel_booking.ipynb in Jupyter Notebook and ensure that hotel_bookings.csv is available in the working directory. Run all cells sequentially to perform the analysis, train and evaluate the models, generate SHAP plots and export the trained model.
 
 ## How to Run the Application
 
